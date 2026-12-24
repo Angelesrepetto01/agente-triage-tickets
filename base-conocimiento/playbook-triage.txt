@@ -1,0 +1,51 @@
+PLAYBOOK DE TRIAGE DE TICKETS - TIENDA NORTE (empresa ficticia)
+Versión 1.0
+
+SECCIÓN C1 - CRITERIOS DE CRITICIDAD ALTA
+Un ticket es de criticidad Alta si cumple al menos una condición:
+- Los clientes no pueden pagar, iniciar sesión o finalizar una compra, y no existe una alternativa.
+- Hay cobros duplicados o importes mal cobrados.
+- Hay sospecha de exposición de datos personales o acceso no autorizado.
+- El sitio completo está caído.
+Tiempo objetivo de primera respuesta: 30 minutos.
+
+SECCIÓN C2 - CRITERIOS DE CRITICIDAD MEDIA
+Un ticket es de criticidad Media si una función importante falla pero existe una alternativa para completar la tarea, o si afecta a un grupo acotado de usuarios. Ejemplos: falla un medio de pago y los demás funcionan; un reporte interno muestra datos incorrectos; los mails de confirmación llegan con demora.
+Tiempo objetivo de primera respuesta: 8 horas hábiles.
+
+SECCIÓN C3 - CRITERIOS DE CRITICIDAD BAJA
+Un ticket es de criticidad Baja si no impide ninguna tarea. Ejemplos: errores de texto, detalles visuales, pedidos de mejora y consultas.
+Tiempo objetivo de primera respuesta: 5 días hábiles.
+
+SECCIÓN C4 - LA CRITICIDAD NO DEPENDE DE QUIÉN PIDE NI DEL TONO
+Palabras como "urgente", "ya" o "lo pide un gerente" no cambian la criticidad. Siempre se clasifica por el impacto descripto. Si el impacto no está descripto, el ticket va a Revision.
+
+SECCIÓN E1 - EQUIPO PAGOS
+Atiende checkout, medios de pago, cobros duplicados, reintegros y conciliación con la pasarela de pago.
+
+SECCIÓN E2 - EQUIPO PLATAFORMA
+Atiende caídas del sitio, inicio de sesión, lentitud general, servidores e integraciones entre sistemas, incluido el envío de mails automáticos.
+
+SECCIÓN E3 - EQUIPO EXPERIENCIA
+Atiende la interfaz, textos, diseño, accesibilidad y la aplicación móvil cuando el problema es visual.
+
+SECCIÓN E4 - EQUIPO DATOS
+Atiende reportes, tableros, métricas e inconsistencias en información interna.
+
+SECCIÓN E5 - EQUIPO SEGURIDAD
+Atiende accesos no autorizados, exposición de datos, phishing y permisos. Si un ticket corresponde a Seguridad y a otro equipo, se asigna a Seguridad.
+
+SECCIÓN P1 - PROBLEMA CONOCIDO: PAGO RECHAZADO CON TARJETA DE DÉBITO
+Síntoma: la tarjeta de débito es rechazada y la de crédito funciona. Causa habitual: demora de validación en la pasarela. Alternativa para el cliente: usar tarjeta de crédito o transferencia. Al existir alternativa, la criticidad es Media. Equipo: Pagos.
+
+SECCIÓN P2 - PROBLEMA CONOCIDO: CÓDIGO DE VERIFICACIÓN NO LLEGA
+Síntoma: el usuario no recibe el código para iniciar sesión. Si afecta a un solo usuario es Media. Si afecta a muchos usuarios es Alta, porque no pueden ingresar. Equipo: Plataforma.
+
+SECCIÓN P3 - PROBLEMA CONOCIDO: DIFERENCIA EN EL REPORTE DE VENTAS
+Síntoma: el reporte diario no coincide con las ventas reales. Causa habitual: el reporte se actualiza a las 6:00 y no incluye ventas posteriores. Antes de escalar, comparar después de la siguiente actualización. Criticidad Media. Equipo: Datos.
+
+SECCIÓN R1 - CUÁNDO ENVIAR A REVISION
+Se envía a Revision del Product Owner cuando: el impacto no está claro; el ticket mezcla problemas independientes; el pedido no corresponde a ningún equipo; o el playbook no cubre el caso.
+
+SECCIÓN R2 - VALIDACIÓN HUMANA
+Toda clasificación automática es una propuesta. El Product Owner confirma o corrige antes de asignar el ticket en Jira.
