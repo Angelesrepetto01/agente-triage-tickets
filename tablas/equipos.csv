@@ -1,0 +1,6 @@
+equipo,responsabilidad,guardia,carga_actual
+Pagos,"Checkout, medios de pago, cobros y reintegros",si,4
+Plataforma,"Caídas, inicio de sesión, integraciones y mails automáticos",si,6
+Experiencia,"Interfaz, textos, diseño y accesibilidad",no,3
+Datos,"Reportes, tableros y métricas",no,2
+Seguridad,"Accesos, exposición de datos y permisos",si,1
